@@ -2,6 +2,14 @@ Welcome to the rotors_simulator wiki!
 
 # RotorS
 
+Installation Instructions  
+Basic Usage  
+ Getting the multicopter to fly  
+  Send direct motor commands  
+  Let the helicopter hover with ground truth odometry  
+  Create an attitude controller  
+  Usage with a joystick  
+
 RotorSはMAVガゼボシミュレータです。   
 AscTec Hummingbird、AscTec Pelican、AscTec Fireflyなどのマルチロータモデルを提供しますが、シミュレータはこれらのマルチプロセッサでの使用に限定されません。  
 
