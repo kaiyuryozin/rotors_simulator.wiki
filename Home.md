@@ -2,7 +2,7 @@ Welcome to the rotors_simulator wiki!
 
 # RotorS
 
-[Installation Instructions  
+[Installation Instructions]()  
 [Basic Usage]()    
 　[Getting the multicopter to fly]()  
 　　[Send direct motor commands]()  
